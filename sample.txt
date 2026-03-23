@@ -1,1 +1,2 @@
 this is just a simple sample file created for lab purpose
+this is the basic commands 
